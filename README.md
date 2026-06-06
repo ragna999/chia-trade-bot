@@ -178,18 +178,6 @@ CHIA_WALLET_RPC_KEY=C:\Users\<username>\.chia\mainnet\config\ssl\wallet\private_
 CHIA_WALLET_RPC_REJECT_UNAUTHORIZED=true
 ```
 
-## Removed Experiments
-
-Dexie market making, open-offer arbitrage, and Dexie Swap comparison were
-removed from the active bot because current ecosystem liquidity did not justify
-their operational complexity. Their previous behavior, architecture, API
-assumptions, storage model, and rebuild checklist are preserved in
-[`docs/removed-market-making-arbitrage.md`](docs/removed-market-making-arbitrage.md).
-
-Existing `market_making_offers` rows in an older `bot.sqlite` are left untouched
-for historical recovery, but the active application no longer reads or writes
-that table.
-
 ## License
 
 This project is available under the [MIT License](LICENSE). Upstream projects
