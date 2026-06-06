@@ -32,10 +32,24 @@ SAGE_RPC_KEY=C:\Users\<username>\AppData\Roaming\com.rigidnetwork.sage\ssl\walle
 SAGE_RPC_REJECT_UNAUTHORIZED=true
 ```
 
-Enable automatic RPC startup in Sage, then verify it is listening:
+### Sage RPC Requirement
+
+The Sage RPC Server **must be enabled and running** while the bot is in use.
+Without it, the bot cannot read wallet balances, create or cancel offers, run
+swaps, or execute DCA purchases. The default Sage RPC endpoint is
+`https://127.0.0.1:9257`.
+
+In Sage, enable the RPC Server and its automatic startup option. Keep Sage
+running and unlocked when using transaction features. Verify that the default
+RPC port is listening before starting the bot:
 
 ```powershell
 Test-NetConnection 127.0.0.1 -Port 9257
+```
+
+`TcpTestSucceeded` must be `True`. Then start the bot:
+
+```powershell
 npm run dev
 ```
 
