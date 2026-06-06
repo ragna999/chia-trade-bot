@@ -1,0 +1,40 @@
+{
+  "name": "chia-tibetswap-telegram-bot",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    ".env.example",
+    "CONTRIBUTING.md",
+    "docs/",
+    "SECURITY.md",
+    "src/**/*.ts",
+    "!src/**/*.test.ts",
+    "THIRD_PARTY.md",
+    "tsconfig.json"
+  ],
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc --noEmit",
+    "test": "tsx --test src/httpTimeout.test.ts src/tibet/api.test.ts src/trading/dcaPlanner.test.ts src/wallet/tls.test.ts",
+    "pack:check": "node scripts/check-package.mjs",
+    "scan": "tsx src/tools/scanPairs.ts",
+    "wallet:status": "tsx src/tools/walletStatus.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "dotenv": "^16.5.0",
+    "grammy": "^1.36.3",
+    "zod": "^3.25.28"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

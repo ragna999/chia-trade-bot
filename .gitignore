@@ -1,0 +1,17 @@
+node_modules/
+.env
+bot.sqlite
+bot.sqlite-*
+*.log
+
+# Local research clones and browser artifacts are not part of this project.
+chia-wallet-sdk-research/
+sage-research/
+tibet-research/
+.playwright-mcp/
+
+# Local editor and operating-system files.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
